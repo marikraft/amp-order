@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+# Per-shard ablation output. Kept on disk as provenance for the merged
+# tables, but it is fully contained in results/ablation.json and
+# results/final_components.json, so it does not belong in the repo.
+results/ablation_parts/
+
+# Cached nearest-neighbour similarity: derived from the data in seconds,
+# regenerated automatically by make_figures.py if missing.
+results/nn_similarity_values.npy

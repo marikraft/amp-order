@@ -1,0 +1,187 @@
+{
+  "reference_random_gbm": 0.9587197290589526,
+  "test_frac": 0.2,
+  "seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "rows": [
+    {
+      "k": 3,
+      "threshold": 0.2,
+      "n_edges": 32669,
+      "greedy": {
+        "n_clusters": 4422,
+        "n_singletons": 3329,
+        "largest": 71,
+        "mean_size": 1.8541383989145184,
+        "auc": 0.935574692827531,
+        "auc_sd": 0.008034551773996954,
+        "drop_points": 2.31,
+        "test_pos_frac": 0.5025061977643513
+      },
+      "components": {
+        "n_clusters": 3814,
+        "n_singletons": 3054,
+        "largest": 760,
+        "mean_size": 2.1497115888830622,
+        "auc": 0.9091750602477758,
+        "auc_sd": 0.012529494196486548,
+        "drop_points": 4.95,
+        "test_pos_frac": 0.4795499115486734
+      }
+    },
+    {
+      "k": 3,
+      "threshold": 0.3,
+      "n_edges": 18702,
+      "greedy": {
+        "n_clusters": 5076,
+        "n_singletons": 3955,
+        "largest": 50,
+        "mean_size": 1.6152482269503545,
+        "auc": 0.9469376387963249,
+        "auc_sd": 0.007152024870571687,
+        "drop_points": 1.18,
+        "test_pos_frac": 0.49968750928374084
+      },
+      "components": {
+        "n_clusters": 4553,
+        "n_singletons": 3701,
+        "largest": 165,
+        "mean_size": 1.8007906874588184,
+        "auc": 0.9381944173983564,
+        "auc_sd": 0.014438675814162897,
+        "drop_points": 2.05,
+        "test_pos_frac": 0.49511109920733354
+      }
+    },
+    {
+      "k": 3,
+      "threshold": 0.4,
+      "n_edges": 11849,
+      "greedy": {
+        "n_clusters": 5626,
+        "n_singletons": 4526,
+        "largest": 37,
+        "mean_size": 1.457340917170281,
+        "auc": 0.9536992912088222,
+        "auc_sd": 0.0063685013390062115,
+        "drop_points": 0.5,
+        "test_pos_frac": 0.49717806661613234
+      },
+      "components": {
+        "n_clusters": 5171,
+        "n_singletons": 4293,
+        "largest": 89,
+        "mean_size": 1.5855733900599498,
+        "auc": 0.9386514119961569,
+        "auc_sd": 0.014383973326565288,
+        "drop_points": 2.01,
+        "test_pos_frac": 0.499975490924215
+      }
+    },
+    {
+      "k": 2,
+      "threshold": 0.5,
+      "n_edges": 15794,
+      "greedy": {
+        "n_clusters": 5311,
+        "n_singletons": 4201,
+        "largest": 47,
+        "mean_size": 1.5437770664658257,
+        "auc": 0.9434887885299647,
+        "auc_sd": 0.003929553677687581,
+        "drop_points": 1.52,
+        "test_pos_frac": 0.5083100143995962
+      },
+      "components": {
+        "n_clusters": 4804,
+        "n_singletons": 3961,
+        "largest": 121,
+        "mean_size": 1.7067027477102414,
+        "auc": 0.9424185825381295,
+        "auc_sd": 0.0012347924757421392,
+        "drop_points": 1.63,
+        "test_pos_frac": 0.5147280509187324
+      }
+    },
+    {
+      "k": 2,
+      "threshold": 0.6,
+      "n_edges": 8912,
+      "greedy": {
+        "n_clusters": 5919,
+        "n_singletons": 4869,
+        "largest": 30,
+        "mean_size": 1.3852002027369488,
+        "auc": 0.9524833259605054,
+        "auc_sd": 0.007575024882421789,
+        "drop_points": 0.62,
+        "test_pos_frac": 0.4972407127363895
+      },
+      "components": {
+        "n_clusters": 5492,
+        "n_singletons": 4644,
+        "largest": 86,
+        "mean_size": 1.492898761835397,
+        "auc": 0.9488103255061967,
+        "auc_sd": 0.008770926308906966,
+        "drop_points": 0.99,
+        "test_pos_frac": 0.5143144323779004
+      }
+    },
+    {
+      "k": 4,
+      "threshold": 0.15,
+      "n_edges": 27310,
+      "greedy": {
+        "n_clusters": 4596,
+        "n_singletons": 3481,
+        "largest": 70,
+        "mean_size": 1.7839425587467364,
+        "auc": 0.9470357105484717,
+        "auc_sd": 0.004493144143622383,
+        "drop_points": 1.17,
+        "test_pos_frac": 0.5013630927774169
+      },
+      "components": {
+        "n_clusters": 4022,
+        "n_singletons": 3225,
+        "largest": 649,
+        "mean_size": 2.0385380407757334,
+        "auc": 0.9275401988384462,
+        "auc_sd": 0.005105640689886507,
+        "drop_points": 3.12,
+        "test_pos_frac": 0.46238275772922355
+      }
+    },
+    {
+      "k": 4,
+      "threshold": 0.25,
+      "n_edges": 16175,
+      "greedy": {
+        "n_clusters": 5245,
+        "n_singletons": 4130,
+        "largest": 45,
+        "mean_size": 1.5632030505243089,
+        "auc": 0.9479305796406345,
+        "auc_sd": 0.004521870694678478,
+        "drop_points": 1.08,
+        "test_pos_frac": 0.49146341463414633
+      },
+      "components": {
+        "n_clusters": 4743,
+        "n_singletons": 3865,
+        "largest": 92,
+        "mean_size": 1.72865275142315,
+        "auc": 0.9324048431225789,
+        "auc_sd": 0.0047421583325668185,
+        "drop_points": 2.63,
+        "test_pos_frac": 0.48738884560699086
+      }
+    }
+  ]
+}

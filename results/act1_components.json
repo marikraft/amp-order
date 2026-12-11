@@ -1,0 +1,85 @@
+{
+  "note": "session-2 split-rule comparison: 4 seeds, untuned baseline CNN. Superseded as an Act 1 result by results/final_components.json. Numbers unchanged by the session-4 cleanup: the deleted src/cnn.py and src/arch.py at the baseline config give bit-identical scores.",
+  "cnn_config": {
+    "kind": "cnn",
+    "emb_dim": 32,
+    "n_filters": 64,
+    "widths": [
+      3,
+      5,
+      7
+    ],
+    "dropout": 0.3,
+    "n_layers": 1,
+    "epochs": 12,
+    "lr": 0.001,
+    "weight_decay": 0.0001
+  },
+  "setting": {
+    "k": 3,
+    "threshold": 0.4
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "test_frac": 0.2,
+  "results": {
+    "random": {
+      "charge": {
+        "auc": 0.7067979584447999,
+        "sd": 0.006853671051292607
+      },
+      "logreg": {
+        "auc": 0.8348278666926334,
+        "sd": 0.00994630318369744
+      },
+      "gbm": {
+        "auc": 0.9587197290589526,
+        "sd": 0.004182500368127824
+      },
+      "cnn": {
+        "auc": 0.9684146360652474,
+        "sd": 0.0047132363104129054
+      }
+    },
+    "greedy": {
+      "charge": {
+        "auc": 0.7156527726931695,
+        "sd": 0.013113543824744509
+      },
+      "logreg": {
+        "auc": 0.8352191168285514,
+        "sd": 0.009864470369932895
+      },
+      "gbm": {
+        "auc": 0.9536992912088222,
+        "sd": 0.0063685013390062115
+      },
+      "cnn": {
+        "auc": 0.9594908516619617,
+        "sd": 0.006810976130838548
+      }
+    },
+    "components": {
+      "charge": {
+        "auc": 0.7260578782102194,
+        "sd": 0.01946109070358669
+      },
+      "logreg": {
+        "auc": 0.8440598840941897,
+        "sd": 0.020062248406701982
+      },
+      "gbm": {
+        "auc": 0.9386514119961569,
+        "sd": 0.014383973326565288
+      },
+      "cnn": {
+        "auc": 0.9485003084681829,
+        "sd": 0.01041349862515995
+      }
+    }
+  }
+}

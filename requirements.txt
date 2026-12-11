@@ -1,0 +1,8 @@
+# Versions this project was last verified on (Python 3.13, CPU only).
+# Newer versions are likely fine; these are the ones that produced the
+# numbers in the README.
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.10.0
+torch==2.15.0
+matplotlib==3.11.2
